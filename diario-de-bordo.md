@@ -92,3 +92,10 @@ Registro semanal das atividades da equipe. Cada entrada é adicionada **na seman
 
 - Consolidar os retornos dos usuários externos e registrar as evidências de alcance.
 - Avaliar inclusão de novos dados (população, indicadores) e melhorias de desempenho.
+
+## 29/11/2026 — Publicação da API, testes externos e melhorias na documentação
+
+**Participantes:** Luiz Matheus Silva Carvalho 
+
+**O que foi feito:**
+- pesquisar e conversar com os participantes para receber o feedback, para facilitar o uso da api 
