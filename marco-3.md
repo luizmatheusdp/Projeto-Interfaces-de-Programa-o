@@ -4,7 +4,7 @@
 ## Identificação
 
 - **Equipe:** Luiz Matheus Silva Carvalho — 515145; Wanderson Soares da Silva — 538348
-- **Marco e data:** Marco 3 — 27/11/2026
+- **Marco e data:** Marco 3 — //2026
 - **Trilha:** A — API pública de dados abertos sobre municípios do Ceará
 - **Área temática:** Tecnologia e Produção
 - **Endereço público do produto:** https://api-municipios-ceara.onrender.com
@@ -114,22 +114,22 @@ Marque `n.a.` somente nas dimensões que não puderem ser avaliadas. A nota é c
 
 | Dimensão | n.a.? | Pts (0–2) | Por quê, em uma linha |
 | :-- | :-- | :-- | :-- |
-| D1 Qualidade técnica | | 2 | API publicada, com consulta de municípios, validações, tratamento de erros e testes automatizados. |
-| D2 Alcance e adequação ao público | | 2 | Três pessoas externas à UFC utilizaram a API e forneceram retornos sobre sua experiência. |
-| D3 Documentação e reprodutibilidade | | 2 | README, Swagger, instruções de instalação, exemplos de requisições e documentação das fontes disponíveis. |
-| D4 Registro do processo | | 2 | Diário de bordo, histórico do repositório, testes e registros dos contatos externos organizados. |
-| D5 Autoavaliação e reflexão | | 2 | A equipe identificou dificuldades, analisou os retornos recebidos e registrou possibilidades de melhoria. |
+| D1 Qualidade técnica | |  |  |
+| D2 Alcance e adequação ao público | |  |  |
+| D3 Documentação e reprodutibilidade | |  | README, Swagger, instruções de instalação, exemplos de requisições e documentação das fontes disponíveis. |
+| D4 Registro do processo | |  | Diário de bordo, histórico do repositório, testes e registros dos contatos externos organizados. |
+| D5 Autoavaliação e reflexão | |  | A equipe identificou dificuldades, analisou os retornos recebidos e registrou possibilidades de melhoria. |
 
 ## Antes de entregar
 
-- [x] A API possui endereço público.
-- [x] A rota principal está implementada.
-- [x] Os testes automatizados foram executados e aprovados.
-- [x] Existem registros de requisições válidas e inválidas.
-- [x] Três pessoas externas foram convidadas e forneceram retorno.
-- [x] Os feedbacks estão registrados.
-- [x] O README contém instruções e exemplos de utilização.
-- [x] A fonte de dados e os termos de uso estão documentados.
+- [ ] A API possui endereço público.
+- [ ] A rota principal está implementada.
+- [ ] Os testes automatizados foram executados e aprovados.
+- [ ] Existem registros de requisições válidas e inválidas.
+- [ ] Três pessoas externas foram convidadas e forneceram retorno.
+- [ ] Os feedbacks estão registrados.
+- [ ] O README contém instruções e exemplos de utilização.
+- [ ] A fonte de dados e os termos de uso estão documentados.
 - [ ] O diário de bordo está consolidado e atualizado até o Marco 3.
 - [ ] O commit final foi identificado e publicado.
 - [ ] Todas as evidências finais estão organizadas no repositório.
