@@ -10,7 +10,6 @@
 - **Endereço público do produto:** https://api-municipios-ceara.onrender.com
 - **Documentação interativa:** https://api-municipios-ceara.onrender.com/docs
 - **Repositório:** https://github.com/luizmatheusdp/Projeto-Interfaces-de-Programa-o
-- **Commit ou tag desta entrega:** `PREENCHER COM O COMMIT FINAL`
 
 O projeto consiste em uma API pública que permite consultar informações sobre municípios do Ceará utilizando os códigos oficiais do IBGE. A solução foi desenvolvida para facilitar o acesso e o reúso de dados públicos por pessoas externas à universidade.
 
