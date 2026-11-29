@@ -98,4 +98,5 @@ Registro semanal das atividades da equipe. Cada entrada é adicionada **na seman
 **Participantes:** Luiz Matheus Silva Carvalho 
 
 **O que foi feito:**
-- pesquisar e conversar com os participantes para receber o feedback, para facilitar o uso da api 
+- pesquisa e conversa com os participantes, para poder facilitar o uso da API.
+- teste para criar uma interface com campo de entrada 
